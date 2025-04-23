@@ -23,7 +23,8 @@ Este sistema está diseñado como una arquitectura distribuida basada en microse
 ## Flujo de comunicación
 
 
-![Arquitectura_distribuida (1)](https://github.com/user-attachments/assets/b9bd68f0-309f-4fbc-bd26-76964caf5151)
+![diagrama_microservicios](https://github.com/user-attachments/assets/dee87688-071b-49e6-9a69-e0de2203efc8)
+
 
  * El cliente manda una solicitud al Gateway, este redirige la llamada al microservicio correspondiente (gRPC) cumpliendo con el aspecto de arquitectura distribuida en que el cliente no sabe dónde están los recursos y es como si fuera un único hardware.
  * Si el servicio requerido no está disponible el mensaje de la solicitud se encola y al volver a estar disponible se consulta esta cola y procesa la solicitud, se mete a una cola de solicitudes atendidas que posteriormente puede consultar el cliente.
