@@ -17,7 +17,7 @@ Tópicos especiales en Telemática, período 2025-1
 
  * Santiago Gómez Rueda
 
-     * Correo: @eafit.edu.co
+     * Correo: sgomezr13@eafit.edu.co
 
 # 1. Breve descripción de la actividad
 
