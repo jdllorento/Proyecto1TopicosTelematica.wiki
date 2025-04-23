@@ -103,6 +103,12 @@ Este proyecto consiste en la implementación de un sistema distribuido de micros
 
 Instrucciones detalladas y comandos en el Readme.md de este repositorio. A rasgos generales, iniciar Redis en la máquina designada, luego los microservicios en cada máquina, luego iniciar el gateway y ya estaría listo para ejecutar solicitudes.
 
+## Capturas de funcionamiento
+![image](https://github.com/user-attachments/assets/cf15f385-499e-416a-8540-1727506f975b)
+![image](https://github.com/user-attachments/assets/51b0956c-c642-4b7c-a8ed-7dbfe6a76c01)
+![image](https://github.com/user-attachments/assets/7787621f-18df-4a83-8357-cb7a39c3649b)
+
+
 ## Parámetros configurables
 
  * IP del servidor Redis (host=...)
